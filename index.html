@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- <link href="https://fonts.googleapis.com/css2?family=Trade+Winds&display=swap" rel="stylesheet"> -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> AM Plants Shop</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" type="text/css" href="./style.css">
+</head>
+
+<body>
+    <div class="all">
+        <nav>
+            <div class="logo">
+                <h3>    AM Plants .</h3>
+            </div>
+            <ul>
+                <li><a href="#home"> Home       </a></li>
+                <li><a href="#shop"> Shop       </a></li>
+                <li><a href="#about"> About Us    </a></li>
+                <li><a href="#blog"> Blog       </a></li>
+                <li><a href="#contact"> Contact    </a></li>
+                <i class="fa-solid fa-bars"></i>
+            </ul>
+            <div class="icon">
+                <i class="fa-solid fa-shopping-cart" onclick="cartopen('open')"></i>
+                <div class="profile-page">
+                        <p> Please enter your Details </p>
+                        <button onclick="login(innerText)"> Sign In </button>
+                        <button onclick="login(innerText)"> Sign Up </button>
+                        <button onclick="cartopen('loginout')"> Later </button>
+                    </div>
+                <i class="fa-solid fa-user my-user" onclick="cartopen('login')">
+                <!-- <i class="fa-solid fa-circle-xmark" onclick="cartopen('close')"></i> -->
+                    
+                </i>
+            </div>
+        </nav>
+        <div class="box1">
+            <div class="home" id="home">
+                <div class="pro-table">
+                    <div class="row1">
+                        <h3>    Items </h3>
+                        <i class="fa-solid fa-circle-xmark" onclick="cartopen('close')"></i>
+                    </div>
+                    <div class="pro-card">
+                        
+                    </div>
+                    <div class="total">
+                        <h3>Total</h3>
+                        <h2> $ <span>0</span></h2>
+                    </div>
+                </div>
+                <section>
+                    <h1> Feel Free </h1>
+                    <h1><span> Plant </span> a New Tree</h1>
+                    <p>
+                        Planting trees is woderful act of giving back to nature which is ultimately , the same as giving
+                        to yourself , and the best part is that it is free.
+                    </p>
+                    <button>    Discover <i class="fa-solid fa-arrow-right"></i></button>
+                </section>
+                <section>
+                    <img src="./3.png" alt="">
+                </section>
+                <!-- Slide count -->
+                <div class="count">
+                    <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+                </div>
+            </div>
+        </div>
+        <div class="box2" id='about'>
+            <h1>    Shop By Catagories</h1>
+            <div class="categrey">   
+            <section>
+                <h2>    ROUND POTTED PLANTS </h2>
+                <img src="./2.png" alt=""/>
+            </section>
+            <section>
+                <h2>    SQUARE POTTED PLANTS </h2>
+                <img src="./2.png" alt=""/>
+            </section>
+            <section>
+                <h2>    ALL POTTED PLANTS </h2>
+                <img src="./2.png" alt=""/>
+            </section>
+            </div>
+        </div>
+        <div class="box3" id='shop'>
+            <h1>    OUR PLANTS </h1>
+            <div class="plants">
+                <section>
+                    <h4> All </h4>
+                    <h4> Ceilling </h4>
+                    <h4> Wall </h4>
+                    <h4> Vase </h4>
+                    <h4> Pot </h4>
+                </section>
+                <div class="plant-img">
+                </div>
+            </div>
+        </div>
+        <div>
+            <div class="info">
+                 <section>
+                    <h1>    YOU DESERVE DEST </h1>
+                    <h3>    Subcribe & get <span> 10% discount </span></h3>
+                    <button onclick="cartopen('sub')" id='sub'>    Subcribe </button>
+                    <div class="sub-page">
+                        <section>
+                            <h3>    Mothly Plan <span> $ 50</span></h3>
+                            <ul>
+                                <li> Free Delivery </li>
+                                <li> No Ads </li>
+                                <li> 25% discount </li>
+                                <li> Fast Delivery </li>
+                                <li> Import</li>
+                            </ul>
+                            <div>
+                                <button class="pay"  onclick="cartopen('subpay')"> Pay Now </button>
+                                <button class="pay-back"  onclick="cartopen('subback')"> Back </button>
+                            </div>
+                        </section>
+                        <section>
+                            <h3>    Yearly Plan <span> $ 500</span></h3>
+                            <ul>
+                                <li> Free Delivery </li>
+                                <li> No Ads </li>
+                                <li> 25% discount </li>
+                                <li> Fast Delivery </li>
+                                <li> Import</li>
+                            </ul>
+                            <div>
+                                <button class="pay"  onclick="cartopen('subpay')"> Pay Now </button>
+                                <button class="pay-back"  onclick="cartopen('subback')"> Back </button>
+                            </div>
+                        </section>
+                    </div>
+                </section>
+                <img src="./3.png" alt=""/>
+            </div>
+        </div>
+        <div id='blog'>
+            <h1> BLOG </h1>
+            <div class="blog">
+                <section>
+                    <img src="./1.png" alt="" />
+                    <p>09 September 2025 </p>
+                    <h4> How to manage home garden </h4>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat similique consequuntur vitae
+                        sapiente saepe quia nam, quibusdam aliquid at hic nemo quasi dicta ex. Eos.
+                    </p>
+                    <button>Read more</button>
+                </section>
+                <section>
+                    <img src="./1.png" alt="" />
+                    <p>09 September 2025 </p>
+                    <h4> Take care of your plant </h4>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat similique consequuntur vitae
+                        sapiente saepe quia nam, quibusdam aliquid at hic nemo quasi dicta ex. Eos.
+                    </p>
+                    <button>Read more</button>
+                </section>
+            </div>
+        </div>
+        <footer id='contact'>
+            <div>
+                <h3> Plants. </h3>
+                <p>
+                    Plants gives you best plant to engage more to all customer. Collaborate with friends and family
+                </p>
+            </div>
+            <div class="page">
+                <section>
+                    <h4>    Services </h4>
+                    <p>     Product Pricing </p>
+                    <p>     Help & Support </p>
+                    <p>     FAQ </p>
+                </section>
+                <section>
+                    <h4>    Products </h4>
+                    <p>     Living Room </p>
+                    <p>     Dinning Room </p>
+                    <p>     Office </p>
+                    <p>     Outdoor </p>
+                </section>
+                <section>
+                    <h4>    Contact </h4>
+                    <p>     No.143 , </p>
+                    <p>     Love Street , </p>
+                    <p>     Chennai-600143 </p>
+                    <p>     love143@gmail.com </p>
+                </section>
+            </div>
+        </footer>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
